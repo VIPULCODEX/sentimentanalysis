@@ -1,0 +1,10 @@
+transformers>=4.40.0
+datasets>=2.19.0
+evaluate>=0.4.1
+accelerate>=0.29.0
+huggingface_hub>=0.22.0
+scikit-learn>=1.4.0
+torch>=2.2.0
+numpy>=1.26.0
+tqdm>=4.66.0
+cryptography>=42.0.0
